@@ -1,0 +1,34 @@
+# Dépendances
+node_modules/
+package-lock.json
+yarn.lock
+
+# Variables d'environnement (contient des identifiants sensibles)
+.env
+.env.local
+.env.*.local
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Résultats de test
+test-results/
+coverage/
+
+# Fichiers temporaires
+tmp/
+temp/
